@@ -1,4 +1,3 @@
-from cgitb import lookup
 import unicodedata as ud
 import random
 from PyQt5.QtGui import QPainter, QBrush, QPen, QColor, QFont, QFontDatabase
